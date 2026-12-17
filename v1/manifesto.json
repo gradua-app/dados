@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "minVersionCode": 0,
- "publicadoEm": "2026-12-17T15:08:46Z",
+ "publicadoEm": "2026-12-17T18:17:52Z",
  "arquivos": [
   {
    "caminho": "inatel/calendario.json",
@@ -884,6 +884,12 @@
    "tipo": "siglas",
    "bytes": 120,
    "sha256": "1ba531760d031ae44bed3757688ec0def50165bc1c804cd1e3004da62dc7af0c"
+  },
+  {
+   "caminho": "unifei/turmas_2027_1.json",
+   "tipo": "outro",
+   "bytes": 146341,
+   "sha256": "1a2a2247759accd1f6e2ab8b3a6f4fb2a53a1112855fa8151f9118aee7d0f68d"
   }
  ]
 }
