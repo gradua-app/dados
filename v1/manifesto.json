@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "minVersionCode": 0,
- "publicadoEm": "2026-12-14T19:49:59Z",
+ "publicadoEm": "2026-12-17T15:08:46Z",
  "arquivos": [
   {
    "caminho": "inatel/calendario.json",
@@ -378,8 +378,8 @@
   {
    "caminho": "unifei/calendario.json",
    "tipo": "calendario",
-   "bytes": 2398,
-   "sha256": "13da8fd4a30447a8ef6783da3cc00f0618d6013fdac3132e3da5c9edd0b84959"
+   "bytes": 2376,
+   "sha256": "6af42b6c8c8f1b05c803f8a82f939ef1cb0fd6b1643d97ef609823173357f034"
   },
   {
    "caminho": "unifei/cursos.json",
