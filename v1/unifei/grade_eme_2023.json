@@ -1297,7 +1297,9 @@
      "sigla": "EME802",
      "tipo": "PRE2"
     }
-   ]
+   ],
+   "teorica": 48,
+   "pratica": 0
   },
   {
    "sigla": "EME914",

@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "minVersionCode": 0,
- "publicadoEm": "2026-12-17T18:17:52Z",
+ "publicadoEm": "2026-12-21T13:57:31Z",
  "arquivos": [
   {
    "caminho": "inatel/calendario.json",
@@ -678,8 +678,8 @@
   {
    "caminho": "unifei/grade_eam_2023.json",
    "tipo": "grade",
-   "bytes": 18236,
-   "sha256": "6d844ef3831ac2b65355cf48b4a5a72ce17da854854d49756c5d9d470d2d2516"
+   "bytes": 18181,
+   "sha256": "4811345f9570e1f8e3ef045353b12c73211c5a0bae81ad7028a68e5ca321479b"
   },
   {
    "caminho": "unifei/grade_eami_2023.json",
@@ -744,8 +744,8 @@
   {
    "caminho": "unifei/grade_ehd_2023.json",
    "tipo": "grade",
-   "bytes": 19574,
-   "sha256": "2f12324ee203d48d4b091e291e034d82f968160351d6b25e4b39f37814182b5b"
+   "bytes": 19519,
+   "sha256": "1bfb04224c4ef408c634dccf9359b178804d712609ad3c5c13c71f7bf04b9e1b"
   },
   {
    "caminho": "unifei/grade_elt_2026.json",
@@ -768,8 +768,8 @@
   {
    "caminho": "unifei/grade_eme_2023.json",
    "tipo": "grade",
-   "bytes": 23997,
-   "sha256": "69baa8372880a734532e144b259f4085115456c946c562c57073d1c99bc775cd"
+   "bytes": 24032,
+   "sha256": "0049810c6bd414249b2f2022259ecb09fc334ff4b08679db3844499fa5830034"
   },
   {
    "caminho": "unifei/grade_emei_2023.json",
@@ -888,8 +888,8 @@
   {
    "caminho": "unifei/turmas_2027_1.json",
    "tipo": "outro",
-   "bytes": 146341,
-   "sha256": "1a2a2247759accd1f6e2ab8b3a6f4fb2a53a1112855fa8151f9118aee7d0f68d"
+   "bytes": 150964,
+   "sha256": "baa5a081d1ede72bc98a16b4179a0aa3a0812a501971268b3d2290e3c01db66a"
   }
  ]
 }
